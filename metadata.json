@@ -1,0 +1,6 @@
+{
+  "name": "Buildora",
+  "description": "A premium, fully responsive, AI-powered drag-and-drop website builder with instant templates and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
